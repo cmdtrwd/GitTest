@@ -1,0 +1,17 @@
+/Assets/Scenes/
+/Assets/Settings/
+/Assets/TutorialInfo/
+/Library/
+/Logs/
+/Temp/
+/Packages/
+/UserSettings/
+/.vscode/
+/Assets/Scripts/*.meta
+/ProjectSettings/
+*.meta
+*.csproj
+*.sln
+*.asset
+*.inputactions
+
